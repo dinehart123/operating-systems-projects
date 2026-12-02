@@ -1,0 +1,9 @@
+# Build output
+*.o
+scheduling/chargebay
+pagetabling-with-tlb/gpummu
+mutual-exclusion-and-monitors/carassembly
+
+# Editor / course tooling
+.vscode/
+.assessme/
